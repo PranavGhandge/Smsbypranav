@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8" />
+    <title>Student Management System</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="dashboard.css">
+</head>
+
+<body>
+    <div class="sidebar">
+        <h2>SMS</h2>
+        <ul>
+            <li><a href="dashboard.html" class="menu-link">📊 Dashboard</a></li>
+            <li><a href="all-student.html" class="menu-link">👨‍🎓 All Student</a></li>
+            <li><a href="attendence.html" class="menu-link">🕒 Attendance</a></li>
+            <li><a href="fees.html" class="menu-link">💰 Fees</a></li>
+            <li><a href="marks.html" class="menu-link">📑 Marks</a></li>
+        </ul>
+        <button class="theme-btn" onclick="toggleTheme()">🌙 Change Theme</button>
+
+        <button class="sidebar-logout" onclick="logout()">Logout</button>
+    </div>
+
+    <div class="main">
+        <div class="navbar">
+            <div class="app-name">Student Management System</div>
+            <span class="user-badge">👤 Admin</span>
+        </div>
+
+        <div class="content">
+            <div class="dashboard-cards">
+                <div class="card">
+                    <h3>Total Student</h3>
+                    <p id="totalemp">0</p>
+                </div>
+                <div class="card">
+                    <h3>Present Student</h3>
+                    <p id="presentemp">3</p>
+                </div>
+                <div class="card">
+                    <h3>Absent Students</h3>
+                    <p id="absenttemp">2</p>
+                </div>
+                <div class="card">
+                    <h3>Total Fees Pending</h3>
+                    <p id="salery">0</p>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <script src="dashboard.js">
+
+    </script>
+
+</body>
+
+</html>

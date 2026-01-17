@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <title>All Students</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="all-student.css">
+</head>
+
+<body>
+    <div class="sidebar">
+        <h2>SMS</h2>
+        <ul>
+            <li><a href="dashboard.html" class="menu-link">📊 Dashboard</a></li>
+            <li><a href="all-student.html" class="menu-link">👨‍🎓 All Student</a></li>
+            <li><a href="attendence.html" class="menu-link">🕒 Attendance</a></li>
+            <li><a href="fees.html" class="menu-link">💰 Fees</a></li>
+            <li><a href="marks.html" class="menu-link">📑 Marks</a></li>
+        </ul>
+
+        <button class="sidebar-logout">Logout</button>
+    </div>
+    <div class="main">
+
+        <div class="navbar">
+            <h3>All Students</h3>
+            <span class="user-badge">👤 Admin</span>
+        </div>
+
+        <div class="content">
+            <div class="top-bar">
+                <input type="text" placeholder="Search student..." id="searchstd">
+                <ul>
+                    <li><a href="addstudent.html"><button class="add-btn">+ Add Student</button></a></li>
+                </ul>
+            </div>
+            <table>
+                <thead>
+                    <tr>
+                        <th>Roll No</th>
+                        <th>Name</th>
+                        <th>Mobile</th>
+                        <th>Email</th>
+                        <th>Class</th>
+                        <th>Action</th>
+                    </tr>
+                </thead>
+                <tbody>
+                </tbody>
+            </table>
+
+
+        </div>
+    </div>
+    <script src="all-student.js"></script>
+</body>
+
+</html>

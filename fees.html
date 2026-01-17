@@ -1,0 +1,116 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <title>Fees Management</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="fees.css">
+</head>
+
+<body>
+
+    <div class="sidebar">
+        <h2>SMS</h2>
+        <ul>
+            <li><a href="dashboard.html" class="menu-link">📊 Dashboard</a></li>
+            <li><a href="all-student.html" class="menu-link">👨‍🎓 All Student</a></li>
+            <li><a href="attendence.html" class="menu-link">🕒 Attendance</a></li>
+            <li><a href="fees.html" class="menu-link">💰 Fees</a></li>
+            <li><a href="marks.html" class="menu-link">📑 Marks</a></li>
+        </ul>
+        <button class="sidebar-logout">Logout</button>
+    </div>
+
+    <div class="main">
+        <div class="navbar">
+            <h3>Fees Management</h3>
+            <span class="user-badge">👤 Admin</span>
+        </div>
+
+        <div class="content">
+            <div class="top-bar">
+                <input type="text" placeholder="Search student...">
+                <button class="add-btn">+ Add Fees</button>
+            </div>
+
+            <table>
+                <thead>
+                    <tr>
+                        <th>Roll No</th>
+                        <th>Student Name</th>
+                        <th>Class</th>
+                        <th>Total Fees</th>
+                        <th>Paid</th>
+                        <th>Pending</th>
+                        <th>Status</th>
+                        <th>Action</th>
+                    </tr>
+                </thead>
+
+                <tbody>
+                    
+                </tbody>
+            </table>
+
+        </div>
+    </div>
+
+    <div class="modal" id="feesModal">
+        <div class="modal-box">
+            <h3>Add Fees</h3>
+
+            <form>
+                <div class="form-group">
+                    <label>Student Name</label>
+                    <input type="text" placeholder="Enter student name" required>
+                </div>
+
+                <div class="form-group">
+                    <label>Class</label>
+                    <input type="text" placeholder="Enter class" required>
+                </div>
+
+                <div class="form-group">
+                    <label>Total Fees</label>
+                    <input type="number" placeholder="Total fees" required>
+                </div>
+
+                <div class="form-group">
+                    <label>Paid Fees</label>
+                    <input type="number" placeholder="Paid amount" required>
+                </div>
+
+                <div class="form-group">
+                    <label>Payment Date</label>
+                    <input type="date" required>
+                </div>
+
+                <div class="form-group">
+                    <label>Payment Mode</label>
+                    <select>
+                        <option>Cash</option>
+                        <option>UPI</option>
+                        <option>Bank Transfer</option>
+                    </select>
+                </div>
+
+                <div class="modal-actions">
+                    <button type="button" class="cancel-btn" onclick="closeModal()">Cancel</button>
+                    <button type="submit" class="save-btn">Save</button>
+                </div>
+            </form>
+
+            <span class="close-btn" onclick="closeModal()">✖</span>
+        </div>
+    </div>
+
+    <script src="fees.js">
+
+    </script>
+
+</body>
+
+</html>
